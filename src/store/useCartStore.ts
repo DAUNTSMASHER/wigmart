@@ -62,7 +62,7 @@ export const useCartStore = create<CartStore>()(
       },
     }),
     {
-      name: "wig-mart-cart",
+      name: "toupeemart-cart",
     }
   )
 );

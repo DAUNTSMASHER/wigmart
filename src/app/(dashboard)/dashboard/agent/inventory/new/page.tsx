@@ -28,7 +28,7 @@ export default function AgentNewProductPage() {
   // Form State
   const [formData, setFormData] = useState({
     name: "",
-    category: "Lace Front Wigs",
+    category: "Lace Front Toupees",
     description: "",
     variants: [
       { id: "v1", length: "18\"", color: "1B", price: 299, stock: 5, sku: "", baseSize: "8x10", density: "130%", hairOrigin: "Indian Remy" }
@@ -126,7 +126,7 @@ export default function AgentNewProductPage() {
                     onChange={(e) => setFormData({...formData, category: e.target.value})}
                     className="w-full px-5 py-4 bg-surface border border-border rounded-2xl focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all appearance-none font-medium"
                   >
-                     <option>Lace Front Wigs</option>
+                     <option>Lace Front Toupees</option>
                      <option>Full Lace Systems</option>
                      <option>Skin Systems</option>
                      <option>Toupees</option>

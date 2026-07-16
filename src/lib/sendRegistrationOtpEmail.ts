@@ -15,7 +15,7 @@ export async function sendRegistrationOtpEmail(
   }
 
   const from =
-    process.env.REGISTRATION_EMAIL_FROM ?? "Wig Mart <onboarding@resend.dev>";
+    process.env.REGISTRATION_EMAIL_FROM ?? "Toupee Mart <onboarding@resend.dev>";
 
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
@@ -26,11 +26,11 @@ export async function sendRegistrationOtpEmail(
     body: JSON.stringify({
       from,
       to: [to],
-      subject: "Your Wig Mart verification code",
+      subject: "Your Toupee Mart verification code",
       html: `<p>Hi${name ? ` ${escapeHtml(name)}` : ""},</p>
 <p>Your verification code is:</p>
 <p style="font-size:28px;font-weight:bold;letter-spacing:6px;font-family:monospace;">${escapeHtml(code)}</p>
-<p>This code expires in <strong>10 minutes</strong>. If you did not try to create a Wig Mart account, you can ignore this email.</p>`,
+<p>This code expires in <strong>10 minutes</strong>. If you did not try to create a Toupee Mart account, you can ignore this email.</p>`,
     }),
   });
 

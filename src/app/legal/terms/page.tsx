@@ -11,7 +11,7 @@ export default function TermsOfService() {
             Professional Eligibility
           </h2>
           <p className="text-foreground/70 leading-relaxed text-lg">
-            Wig Mart is an exclusive B2B marketplace. Access is restricted to licensed hair professionals, salon owners, and authorized wholesalers. By utilizing this platform, you affirm that you are a verified professional in the hair industry.
+            Toupee Mart is an exclusive B2B marketplace. Access is restricted to licensed hair professionals, salon owners, and authorized wholesalers. By utilizing this platform, you affirm that you are a verified professional in the hair industry.
           </p>
         </section>
 
@@ -31,7 +31,7 @@ export default function TermsOfService() {
             Order Fulfillment & Logistics
           </h2>
           <p className="text-foreground/70 leading-relaxed text-lg">
-            Standard delivery is facilitated by verified global carriers (DHL, FedEx). International orders are subject to regional customs protocols; Wig Mart provides all necessary B2B documentation but is not liable for sovereign customs delays.
+            Standard delivery is facilitated by verified global carriers (DHL, FedEx). International orders are subject to regional customs protocols; Toupee Mart provides all necessary B2B documentation but is not liable for sovereign customs delays.
           </p>
         </section>
 

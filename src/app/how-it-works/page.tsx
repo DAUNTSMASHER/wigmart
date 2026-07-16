@@ -38,7 +38,7 @@ const steps = [
   {
     id: "04",
     title: "Artisan Verification",
-    description: "A local Wig Mart agent verifies the quality and specifications of your system at the source before shipment.",
+    description: "A local Toupee Mart agent verifies the quality and specifications of your system at the source before shipment.",
     icon: ShieldCheck,
     color: "bg-amber-500",
   },

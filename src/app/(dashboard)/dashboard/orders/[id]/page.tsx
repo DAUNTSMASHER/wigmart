@@ -336,7 +336,7 @@ export default function BuyerOrderDetailPage({ params }: { params: Promise<{ id:
                     </div>
                     <div className="p-8 bg-white/5 rounded-2xl border border-white/10 space-y-4">
                        <p className="text-[10px] font-black text-white/40 uppercase tracking-widest">Tracking Reference</p>
-                       <p className="text-2xl font-black uppercase tracking-tighter text-accent">{order.trackingId || "WIGM-RT-9012"}</p>
+                       <p className="text-2xl font-black uppercase tracking-tighter text-accent">{order.trackingId || "TPMT-RT-9012"}</p>
                     </div>
                  </div>
                  
@@ -392,7 +392,7 @@ export default function BuyerOrderDetailPage({ params }: { params: Promise<{ id:
                </div>
                <h2 className="text-xl font-black tracking-tight uppercase">B2B Verified</h2>
                <p className="text-[10px] font-medium opacity-60 leading-relaxed uppercase tracking-wider">
-                  Your transaction is protected by Wig Mart Secure Escrow. Funds are only released upon shipment verification.
+                  Your transaction is protected by Toupee Mart Secure Escrow. Funds are only released upon shipment verification.
                </p>
             </div>
           </div>

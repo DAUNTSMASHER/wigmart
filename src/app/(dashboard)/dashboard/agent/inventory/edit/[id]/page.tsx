@@ -45,7 +45,7 @@ export default function AgentEditProductPage() {
           const data = snap.data();
           setFormData({
             name: data.name || "",
-            category: data.category || "Lace Front Wigs",
+            category: data.category || "Lace Front Toupees",
             description: data.description || "",
             variants: data.variants || []
           });
@@ -159,7 +159,7 @@ export default function AgentEditProductPage() {
                     onChange={(e) => setFormData({...formData, category: e.target.value})}
                     className="w-full px-5 py-4 bg-surface border border-border rounded-2xl focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all appearance-none font-medium"
                   >
-                     <option>Lace Front Wigs</option>
+                     <option>Lace Front Toupees</option>
                      <option>Full Lace Systems</option>
                      <option>Skin Systems</option>
                      <option>Toupees</option>

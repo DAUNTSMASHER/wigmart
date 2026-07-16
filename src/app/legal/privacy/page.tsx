@@ -13,7 +13,7 @@ export default function PrivacyPolicy() {
             Data Integrity & Collection
           </h2>
           <p className="text-foreground/70 leading-relaxed text-lg">
-            Wig Mart operates on a strict "Professional-Only" basis. We collect business identity data, including tax IDs and professional hair industry certifications, to ensure the integrity of our wholesale pricing model.
+            Toupee Mart operates on a strict "Professional-Only" basis. We collect business identity data, including tax IDs and professional hair industry certifications, to ensure the integrity of our wholesale pricing model.
           </p>
         </section>
 
@@ -33,14 +33,14 @@ export default function PrivacyPolicy() {
             B2B Information Sharing
           </h2>
           <p className="text-foreground/70 leading-relaxed text-lg">
-            Your business data is only shared with verified sellers and logistics partners strictly for order fulfillment. Wig Mart does not monetize professional user data through third-party advertising networks.
+            Your business data is only shared with verified sellers and logistics partners strictly for order fulfillment. Toupee Mart does not monetize professional user data through third-party advertising networks.
           </p>
         </section>
 
         <div className="p-10 bg-surface rounded-[2.5rem] border border-border flex flex-col md:flex-row items-center justify-between gap-8">
           <div>
             <p className="text-sm font-black text-secondary mb-1 uppercase tracking-widest">Global Compliance</p>
-            <p className="text-xs text-foreground/40 font-medium">Direct inquiries to: <span className="text-primary">legal@wigmart.com</span></p>
+            <p className="text-xs text-foreground/40 font-medium">Direct inquiries to: <span className="text-primary">legal@toupeemart.com</span></p>
           </div>
           <div className="h-12 w-12 rounded-2xl bg-white border border-border flex items-center justify-center shadow-soft">
              <ShieldCheck className="h-6 w-6 text-primary" />

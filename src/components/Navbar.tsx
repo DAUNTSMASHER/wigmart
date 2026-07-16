@@ -45,14 +45,15 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="sticky top-0 z-[60] w-full border-b border-border bg-white/80 backdrop-blur-xl shrink-0">
-      <div className="mx-auto flex h-24 max-w-7xl items-center justify-between px-6 sm:px-10">
-        <div className="flex items-center gap-12">
+    <nav className="sticky top-0 z-[60] w-full border-b border-border bg-white/90 backdrop-blur-xl shrink-0">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-8">
+        <div className="flex items-center gap-8">
           <Link href="/" className="flex items-center group transition-transform hover:scale-105 active:scale-95">
             <Logo size="md" />
+            <span className="text-sm font-black tracking-tight text-secondary uppercase ml-2.5 hidden sm:block">Toupee Mart</span>
           </Link>
           
-          <div className="hidden lg:flex items-center gap-10">
+          <div className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) => (
               <Link 
                 key={link.name}
@@ -108,7 +109,7 @@ export default function Navbar() {
               </Link>
               <Link 
                 href="/register" 
-                className="fintech-button bg-secondary text-white hover:bg-secondary-dark shadow-deep py-3.5 px-8 text-[10px] font-black uppercase tracking-[0.2em]"
+                className="fintech-button bg-primary text-white hover:bg-primary-dark shadow-medium py-2 px-4 text-[10px] font-black uppercase tracking-wider"
               >
                 Join Network
               </Link>
@@ -142,17 +143,20 @@ export default function Navbar() {
               transition={{ type: "spring", damping: 25, stiffness: 200 }}
               className="fixed inset-y-0 right-0 w-full max-w-sm bg-white z-[80] shadow-2xl lg:hidden flex flex-col"
             >
-              <div className="h-24 flex items-center justify-between px-8 border-b border-border">
-                <Logo size="sm" />
+              <div className="h-16 flex items-center justify-between px-6 border-b border-border">
+                <div className="flex items-center gap-2">
+                  <Logo size="sm" />
+                  <span className="text-xs font-black tracking-tight text-secondary uppercase">Toupee Mart</span>
+                </div>
                 <button 
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="p-3 text-secondary/20 hover:text-red-500 transition-colors"
+                  className="p-2 text-secondary/40 hover:text-red-500 transition-colors"
                 >
-                  <X className="h-6 w-6" />
+                  <X className="h-5 w-5" />
                 </button>
               </div>
 
-              <div className="flex-grow overflow-y-auto p-8 space-y-10">
+              <div className="flex-grow overflow-y-auto p-6 space-y-6">
                 <div className="space-y-4">
                   <p className="text-[9px] font-black text-foreground/20 uppercase tracking-[0.3em] mb-6">Navigation</p>
                   {navLinks.map((link) => (

@@ -17,8 +17,8 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "Wig Mart | Premium Hair Marketplace",
-  description: "The professional centralized marketplace for wigs and hair systems.",
+  title: "Toupee Mart | Premium Hair Marketplace",
+  description: "The professional centralized marketplace for toupees and hair systems.",
 };
 
 import FCMHandler from "@/components/FCMHandler";

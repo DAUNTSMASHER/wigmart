@@ -5,34 +5,34 @@
   --font-sans: var(--font-app-sans), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-app-serif), ui-serif, Georgia, "Times New Roman", serif;
 
-  /* PayPal Blue + Deep Navy - trusted, professional fintech aesthetic */
-  --color-primary: #0070ba;
-  --color-primary-dark: #003087;
-  --color-primary-muted: #e6f0f9;
-  --color-secondary: #2c2e2f;
-  --color-accent: #00cf92;
+  /* Clean Slate & Sky Blue - sophisticated, simple, compact modern aesthetic */
+  --color-primary: #1e293b;
+  --color-primary-dark: #0f172a;
+  --color-primary-muted: #f1f5f9;
+  --color-secondary: #334155;
+  --color-accent: #0284c7;
 
   --color-background: #ffffff;
-  --color-surface: #f5f7fa;
-  --color-foreground: #2c2e2f;
-  --color-border: #dbe0e3;
+  --color-surface: #f8fafc;
+  --color-foreground: #0f172a;
+  --color-border: #e2e8f0;
 
-  --shadow-soft: 0 2px 8px rgba(0, 48, 135, 0.03);
-  --shadow-medium: 0 4px 16px rgba(0, 48, 135, 0.05);
-  --shadow-deep: 0 12px 32px rgba(0, 48, 135, 0.08);
+  --shadow-soft: 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-medium: 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-deep: 0 8px 24px rgba(15, 23, 42, 0.08);
 }
 
 :root {
   --background: #ffffff;
-  --foreground: #2c2e2f;
-  --surface: #f5f7fa;
-  --primary: #0070ba;
-  --border: #dbe0e3;
+  --foreground: #0f172a;
+  --surface: #f8fafc;
+  --primary: #1e293b;
+  --border: #e2e8f0;
 }
 
 @layer base {
   body {
-    @apply bg-background text-foreground font-sans antialiased selection:bg-primary/25 selection:text-secondary;
+    @apply bg-background text-foreground font-sans antialiased selection:bg-primary/20 selection:text-secondary;
   }
 
   h1,
@@ -54,10 +54,10 @@
 }
 
 .glass-card {
-  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-soft;
+  @apply bg-white/90 backdrop-blur-md border border-border shadow-soft;
 }
 
 .fintech-button {
-  @apply px-5 py-2.5 rounded-full font-medium transition-all duration-200 active:scale-95;
+  @apply px-4 py-2 rounded-xl font-semibold transition-all duration-200 active:scale-95 text-xs tracking-wider uppercase;
 }
 

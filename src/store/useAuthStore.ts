@@ -30,7 +30,7 @@ export const useAuthStore = create<AuthState>()(
       setHydrated: () => set({ isHydrated: true }),
     }),
     {
-      name: 'wig-mart-auth',
+      name: 'toupeemart-auth',
       onRehydrateStorage: () => (state) => {
         state?.setHydrated();
       },

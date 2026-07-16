@@ -126,44 +126,47 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
           isSidebarOpen ? "w-72 translate-x-0" : isMobile ? "w-72 -translate-x-full" : "w-20"
         )}
       >
-        <div className="h-16 flex items-center justify-between px-6 border-b border-border">
-          <Link href="/" className="flex items-center gap-3">
+        <div className="h-16 flex items-center justify-between px-4 border-b border-border">
+          <Link href="/" className="flex items-center gap-2">
             <Logo size="sm" />
+            {(isSidebarOpen || isMobile) && (
+              <span className="text-xs font-black tracking-tight text-secondary uppercase ml-1">Toupee Mart</span>
+            )}
           </Link>
           {isMobile && (
-            <button onClick={() => setIsSidebarOpen(false)} className="p-2 text-foreground/20 hover:text-primary transition-colors">
-              <X className="h-5 w-5" />
+            <button onClick={() => setIsSidebarOpen(false)} className="p-1.5 text-foreground/20 hover:text-primary transition-colors">
+              <X className="h-4 w-4" />
             </button>
           )}
         </div>
 
-        <nav className="flex-grow p-4 space-y-2 overflow-y-auto custom-scrollbar">
+        <nav className="flex-grow p-3 space-y-1.5 overflow-y-auto custom-scrollbar">
           {currentMenu.map((item) => (
             <Link
               key={item.name}
               href={item.href}
               className={cn(
-                "flex items-center gap-4 px-4 py-3.5 rounded-[1.25rem] text-sm font-black transition-all group uppercase tracking-widest",
+                "flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-black transition-all group uppercase tracking-widest",
                 pathname === item.href 
-                  ? "bg-primary text-white shadow-deep" 
-                  : "text-foreground/40 hover:bg-surface hover:text-primary"
+                  ? "bg-primary text-white shadow-soft" 
+                  : "text-foreground/60 hover:bg-surface hover:text-primary"
               )}
             >
-              <item.icon className={cn("h-5 w-5", pathname === item.href ? "text-white" : "text-foreground/20 group-hover:text-primary")} />
-              {(isSidebarOpen || isMobile) && <span>{item.name}</span>}
+              <item.icon className={cn("h-4 w-4 shrink-0", pathname === item.href ? "text-white" : "text-foreground/40 group-hover:text-primary")} />
+              {(isSidebarOpen || isMobile) && <span className="truncate">{item.name}</span>}
             </Link>
           ))}
         </nav>
 
-        <div className="p-6 border-t border-border">
+        <div className="p-4 border-t border-border">
           <button
             onClick={() => {
               logout();
               router.push("/");
             }}
-            className="w-full flex items-center gap-4 px-4 py-3.5 rounded-[1.25rem] text-sm font-black text-red-500 hover:bg-red-50 transition-all uppercase tracking-widest"
+            className="w-full flex items-center gap-3 px-3 py-2 rounded-xl text-xs font-black text-red-500 hover:bg-red-50 transition-all uppercase tracking-widest"
           >
-            <LogOut className="h-5 w-5" />
+            <LogOut className="h-4 w-4 shrink-0" />
             {(isSidebarOpen || isMobile) && <span>Sign Out</span>}
           </button>
         </div>
@@ -201,7 +204,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         </header>
 
         {/* Content Area */}
-        <div className="flex-grow p-4 sm:p-8 overflow-y-auto bg-surface/50">
+        <div className="flex-grow p-4 sm:p-6 overflow-y-auto bg-surface/50">
           <motion.div
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}

@@ -78,7 +78,7 @@ export default function NewProductPage() {
           </Link>
           <div>
             <h3 className="text-2xl font-bold text-secondary">List New Product</h3>
-            <p className="text-sm text-foreground/50">Add a new wig or hair system to the central inventory.</p>
+            <p className="text-sm text-foreground/50">Add a new toupee or hair system to the central inventory.</p>
           </div>
         </div>
 
@@ -108,7 +108,7 @@ export default function NewProductPage() {
                     onChange={(e) => setCategory(e.target.value)}
                     className="w-full px-4 py-3 bg-surface border border-border rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all appearance-none"
                   >
-                     <option>Lace Front Wigs</option>
+                     <option>Lace Front Toupees</option>
                      <option>Full Lace Systems</option>
                      <option>Skin Systems</option>
                      <option>Toupees</option>

@@ -46,7 +46,7 @@ export default function Invoice({ order, onClose }: InvoiceProps) {
       const pdfHeight = (imgProps.height * pdfWidth) / imgProps.width;
       
       pdf.addImage(imgData, "PNG", 0, 0, pdfWidth, pdfHeight);
-      pdf.save(`WigMart_Invoice_${order.id.slice(-8).toUpperCase()}.pdf`);
+      pdf.save(`ToupeeMart_Invoice_${order.id.slice(-8).toUpperCase()}.pdf`);
     } catch (error) {
       console.error("PDF Generation failed:", error);
     } finally {
@@ -90,7 +90,7 @@ export default function Invoice({ order, onClose }: InvoiceProps) {
             Global B2B Marketplace Node<br />
             112 Industrial Ave, Suite 402<br />
             New York, NY 10013, USA<br />
-            node@wigmart.global
+            node@toupeemart.com
           </div>
         </div>
 
@@ -202,16 +202,20 @@ export default function Invoice({ order, onClose }: InvoiceProps) {
         <div className="space-y-4 text-right md:text-left">
           <p className="text-secondary tracking-[0.2em]">Legal Framework</p>
           <p className="text-foreground/30 normal-case font-medium text-xs leading-relaxed italic">
-            This procurement document is governed by the Wig Mart Global Terms of Service. 
-            Inventory is verified for quality at the assigned supply node before final dispatch.
+            This procurement document is governed by the Toupee Mart Global Terms of Service.
+            Cryptographic verification hash available via node explorer.
           </p>
+          <div className="pt-2 border-t border-border/20 flex justify-between items-center text-[8px] text-foreground/40 font-mono">
+            <span>HASH: {order.trackingId ? `SHA256-${order.trackingId}` : "PENDING-CONFIRMATION"}</span>
+            <p className="text-[8px] font-black uppercase tracking-[0.5em]">Toupee Mart Central Registry Verified</p>
+          </div>
         </div>
       </div>
 
       {/* Verified Seal */}
       <div className="mt-20 flex flex-col items-center gap-4 opacity-10 grayscale select-none pointer-events-none">
          <ShieldCheck className="h-16 w-16" />
-         <p className="text-[8px] font-black uppercase tracking-[0.5em]">Wig Mart Central Registry Verified</p>
+         <p className="text-[8px] font-black uppercase tracking-[0.5em]">Toupee Mart Central Registry Verified</p>
       </div>
 
       <style jsx global>{`

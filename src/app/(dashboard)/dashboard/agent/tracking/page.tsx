@@ -84,7 +84,7 @@ export default function AgentTrackingPage() {
               </div>
               <h4 className="text-3xl font-black tracking-tight">Trusted Global Delivery</h4>
               <p className="text-white/60 font-medium leading-relaxed">
-                 All shipments are protected by Wig Mart Logistics Insurance. As an Agent, you are responsible for maintaining real-time accuracy for our buyers.
+                 All shipments are protected by Toupee Mart Logistics Insurance. As an Agent, you are responsible for maintaining real-time accuracy for our buyers.
               </p>
               <button className="bg-white text-secondary px-8 py-4 rounded-2xl font-black uppercase tracking-widest text-xs hover:bg-surface transition-colors shadow-soft">
                  View Logistics Guidelines

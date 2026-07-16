@@ -205,7 +205,7 @@ export default function ProfilePage() {
                             type="text" 
                             value={formData.businessName}
                             onChange={(e) => setFormData({...formData, businessName: e.target.value})}
-                            placeholder="Wig Studio / Factory Name"
+                            placeholder="Toupee Studio / Factory Name"
                             className="w-full px-6 py-4 bg-surface border border-border rounded-[1.5rem] font-bold text-secondary focus:ring-4 focus:ring-primary/5 outline-none transition-all"
                           />
                        </div>
