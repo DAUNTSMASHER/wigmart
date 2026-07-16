@@ -148,7 +148,7 @@ export default function Home() {
                   className="aspect-square max-w-[420px] mx-auto rounded-2xl bg-white overflow-hidden shadow-medium group relative p-2"
                 >
                    <img 
-                     src="/WIG.gif" 
+                     src="/homepagevideo.gif" 
                      alt="Artisan Showcase" 
                      className="w-full h-full object-cover mix-blend-multiply opacity-80"
                    />
