@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "deploy": "opennextjs-cloudflare build && powershell -Command \"Copy-Item -Path '.open-next/worker.js' -Destination '.open-next/assets/_worker.js' -Force; Copy-Item -Path '.open-next/cloudflare','.open-next/server-functions','.open-next/middleware','.open-next/.build' -Destination '.open-next/assets' -Recurse -Force\" && wrangler pages deploy .open-next/assets --project-name=toupeemart --branch=main --commit-dirty=true",
     "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
   },
